@@ -1,0 +1,11 @@
+{
+  "name": "freellmapi",
+  "owner": { "name": "yZamy" },
+  "plugins": [
+    {
+      "name": "freellmapi",
+      "source": "./",
+      "description": "FreeLLMAPI: aggregates free LLM provider tiers behind one OpenAI-compatible /v1 endpoint."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "freellmapi",
+  "version": "0.1.0",
+  "description": "FreeLLMAPI: aggregates free LLM provider tiers behind one OpenAI-compatible /v1 endpoint.",
+  "author": { "name": "yZamy" },
+  "homepage": "https://github.com/yZamy/freellmapi",
+  "repository": "https://github.com/yZamy/freellmapi",
+  "license": "MIT"
+}
